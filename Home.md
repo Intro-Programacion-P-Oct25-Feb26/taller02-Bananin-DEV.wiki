@@ -9,7 +9,10 @@ En el presente repositorio realizar la siguientes tareas:
 <img width="730" height="169" alt="Captura de pantalla 2025-10-16 115537" src="https://github.com/user-attachments/assets/38ef0e95-2e45-4c88-9952-7db388e118d7" />
 
 2. Crear un proyecto con el **IDE de programación Netbeans**, llamado **proyecto01**, el proyecto debe **ser ubicado en la carpeta** creada mediante el proceso de clonación.
+<img width="898" height="499" alt="Captura de pantalla 2025-10-16 120657" src="https://github.com/user-attachments/assets/83badc6b-df95-4e2d-b44d-620b110c0900" />
+
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
+<img width="1146" height="610" alt="Captura de pantalla 2025-10-16 115659" src="https://github.com/user-attachments/assets/102802d8-ac95-4d84-88d7-1e07ca2c5cbf" />
 
 ```
 Ejemplo básico de Java
