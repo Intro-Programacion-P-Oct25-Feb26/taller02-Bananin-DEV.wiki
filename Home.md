@@ -28,11 +28,12 @@ System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado
 
 
 4. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
-
 5. Ejecutar el comando
 ```
 git status
 ```
+<img width="708" height="211" alt="Captura de pantalla 2025-10-16 115852" src="https://github.com/user-attachments/assets/0dae4d65-5226-4415-a5cd-db999d755872" />
+
 Analizar la salida en consola
 <img width="708" height="211" alt="Captura de pantalla 2025-10-16 115852" src="https://github.com/user-attachments/assets/2104eebc-84ab-4d5c-9cdb-a24e013fd160" />
 
