@@ -151,6 +151,7 @@ git push
 ```md
 # Cambio en GitHub
 * Este cambio fue hecho directamente en GitHub
+
 <img width="1149" height="511" alt="Captura de pantalla 2025-10-16 120331" src="https://github.com/user-attachments/assets/d71036f3-3e5b-4f4b-9367-92d8ecfe32dd" />
 
 
