@@ -6,6 +6,8 @@ Welcome to the taller02-Bananin-DEV wiki!
 En el presente repositorio realizar la siguientes tareas:
 
 1. Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
+<img width="730" height="169" alt="Captura de pantalla 2025-10-16 115537" src="https://github.com/user-attachments/assets/38ef0e95-2e45-4c88-9952-7db388e118d7" />
+
 2. Crear un proyecto con el **IDE de programación Netbeans**, llamado **proyecto01**, el proyecto debe **ser ubicado en la carpeta** creada mediante el proceso de clonación.
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
 
