@@ -12,7 +12,6 @@ En el presente repositorio realizar la siguientes tareas:
 <img width="898" height="499" alt="Captura de pantalla 2025-10-16 120657" src="https://github.com/user-attachments/assets/83badc6b-df95-4e2d-b44d-620b110c0900" />
 
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
-<img width="1146" height="610" alt="Captura de pantalla 2025-10-16 115659" src="https://github.com/user-attachments/assets/102802d8-ac95-4d84-88d7-1e07ca2c5cbf" />
 
 ```
 Ejemplo básico de Java
@@ -24,14 +23,16 @@ Manejado desde GitHub
 ```java
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
 ```
+<img width="898" height="499" alt="Captura de pantalla 2025-10-16 120657" src="https://github.com/user-attachments/assets/8ac50ffa-c06a-4f80-a2ff-4f3ef874c2c7" />
 
 4. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
-5. Ejecutar el comando
 
+5. Ejecutar el comando
 ```
 git status
 ```
 Analizar la salida en consola
+<img width="708" height="211" alt="Captura de pantalla 2025-10-16 115852" src="https://github.com/user-attachments/assets/2104eebc-84ab-4d5c-9cdb-a24e013fd160" />
 
 6. Ejecutar el comando
 
