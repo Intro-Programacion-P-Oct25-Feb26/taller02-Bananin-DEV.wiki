@@ -23,7 +23,8 @@ Manejado desde GitHub
 ```java
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
 ```
-<img width="863" height="159" alt="Captura de pantalla 2025-10-16 115738" src="https://github.com/user-attachments/assets/3988a0e8-6d26-4d54-90f8-055d178eac1f" />
+<img width="1146" height="610" alt="Captura de pantalla 2025-10-16 115659" src="https://github.com/user-attachments/assets/7633d611-ced6-4651-bbde-2b45f56bc952" />
+
 
 
 4. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
